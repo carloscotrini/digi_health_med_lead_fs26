@@ -35,6 +35,9 @@ professionals and healthcare decision-makers who are **not** AI specialists.
 - `deep-dives/<NN-topic>/report.md` — focused follow-up brief on a single
   topic, with the primary paper(s) saved alongside it (open-access PDFs as
   `paper*.pdf`; paywalled ones as a citation + abstract in `sources.md`).
+- `toolkit/<name>/` — practical, participant-facing materials (scorecards,
+  exercises, reference sheets) used in or taken home from the workshop, as
+  opposed to the background evidence in `research/` and `synthesis/`.
 - Every folder carries a `CLAUDE.md` describing its purpose.
 - Markdown for all documents. Keep reports skimmable: headers, short
   paragraphs, bulleted takeaways, and a clear sources list.
