@@ -111,6 +111,35 @@ signal, not a randomized trial.
 
 ---
 
+## The first randomized trial (Nov 2025)
+
+The Kaiser and burnout studies above are large but *observational*. As of late
+2025 that gap closed: the first rigorous randomized controlled trial of ambient
+scribes was published.
+
+- **Design:** a pragmatic, three-arm RCT at a large California academic health
+  system — **238 physicians across 14 specialties**, randomized 1:1:1 to
+  Microsoft DAX Copilot, Nabla, or usual-care control, Nov 2024–Jan 2025
+  [Lukac, Mafi et al., *NEJM AI*, 2025].
+- **Documentation time:** Nabla users cut per-note time by **9.5%** vs. control
+  (≈41 seconds/note, from 4m30s to 3m49s; 95% CI −17.2% to −1.8%, p=0.02); DAX
+  showed no significant change vs. control. This confirms the "modest per-note"
+  picture — the savings are real but small *per note*.
+- **Well-being:** **both** scribes improved clinician well-being — total Mini-Z
+  rose (+2.76 for any scribe, p<0.001) and task load and work exhaustion fell
+  (task load −35.8, p=0.01; work exhaustion −0.27 on a 0–4 scale, p=0.01).
+- **Accuracy:** clinically significant inaccuracies were reported as occurring
+  "occasionally" (≈2.7–2.8 on a 5-point scale) — reinforcing edit-before-sign.
+
+**Why this matters:** it upgrades ambient scribes from "strong observational
+signal" to *RCT-backed*, and it independently reproduces both the headline
+benefit (less documentation burden / better well-being) and the headline caveat
+(modest per-note time, residual inaccuracy). A separate pragmatic RCT on
+practitioner well-being also appeared in *NEJM AI* in 2025, so the randomized
+evidence base is now growing — not static.
+
+---
+
 ## Limitations & caveats
 
 1. **Scribes hallucinate — including fabricated clinical content.** In a
@@ -131,10 +160,11 @@ signal, not a randomized trial.
    better organized* but *less succinct* and more error-prone than physician
    notes [Palm et al., *Frontiers in AI*, 2025]. Longer is not better in a chart
    someone else must read in an emergency.
-5. **Evidence has gaps.** The strongest studies are observational/QI designs in
-   volunteer users; downstream effects on coding accuracy, liability, and
-   long-term note quality at scale are not yet settled, and independent analysts
-   caution the economic case "has yet to be proven at scale."
+5. **Evidence is young but maturing.** The first RCT only appeared in late 2025;
+   most large studies remain observational/QI designs in volunteer users.
+   Downstream effects on coding accuracy, liability, and long-term note quality
+   at scale are not yet settled, and independent analysts caution the economic
+   case "has yet to be proven at scale."
 
 ---
 
@@ -172,6 +202,11 @@ signal, not a randomized trial.
 > draft before finalizing it in the record.
 > [Palm et al., *Frontiers in Artificial Intelligence*, 2025]
 
+> In the first randomized controlled trial of ambient scribes (238 physicians,
+> three arms), Nabla cut per-note documentation time by 9.5% versus control
+> (≈41 seconds/note, p = 0.02), and both scribes improved clinician well-being
+> (Mini-Z, task load, work exhaustion). [Lukac, Mafi et al., *NEJM AI*, 2025]
+
 ### Full reference list
 
 - Tai-Seale, M., Liu, V. X., et al. "Ambient Artificial Intelligence Scribes:
@@ -187,6 +222,9 @@ signal, not a randomized trial.
   the quality of AI-generated clinical notes: validated evaluation of a large
   language model ambient scribe." *Frontiers in Artificial Intelligence*
   8:1691499 (2025). https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1691499/full
+- Lukac, P. J., Mafi, J. N., et al. "Ambient AI Scribes in Clinical Practice: A
+  Randomized Trial." *NEJM AI* (Nov 26, 2025). https://ai.nejm.org/doi/abs/10.1056/AIoa2501000
+  Open-access preprint: https://www.medrxiv.org/content/10.1101/2025.07.10.25331333
 - "16K hours saved: Ambient AI scribes at Kaiser Permanente." *Becker's Hospital
   Review* (2025). https://www.beckershospitalreview.com/healthcare-information-technology/ai/16k-hours-saved-ambient-ai-scribes-at-kaiser-permanente/
 - "AI-assisted notetaking gains steady support from Kaiser Permanente

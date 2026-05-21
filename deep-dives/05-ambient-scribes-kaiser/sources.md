@@ -1,11 +1,15 @@
 # Sources — Ambient AI documentation scribes
 
-PDF download status: **no PDF saved.** The JAMA Network Open article is
-open access, but PMC (PMC12492056) renders it as HTML only and serves no
-downloadable main-article PDF — every `/pdf/` and supplement-`bin/` URL returned
-an HTML landing page (~48 KB, no `%PDF` signature) rather than a PDF, including
-via Europe PMC mirrors. The NEJM Catalyst article is paywalled. Per the
-fallback in the task brief, both are captured here with citation and abstract.
+PDF download status (updated):
+- **`paper-frontiers-notequality.pdf`** — Palm et al., *Frontiers in AI* 2025
+  (open access). Downloaded successfully (valid `%PDF`, ~1.1 MB).
+- **`paper-rct-lukac-nejmai-preprint.pdf`** — the open-access medRxiv preprint of
+  the Lukac/Mafi *NEJM AI* 2025 RCT. Downloaded successfully (valid `%PDF`,
+  ~0.93 MB). The published *NEJM AI* version is paywalled.
+- **JAMA Network Open** (PMC12492056) — open access but PMC/Europe PMC serve it
+  as HTML only; no downloadable main-article PDF (every `/pdf/` URL returns a
+  ~48 KB HTML landing page). Captured below as citation + abstract.
+- **NEJM Catalyst** (Kaiser) — paywalled. Captured below as citation + abstract.
 
 ---
 
@@ -121,3 +125,40 @@ Link: https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3
 - Hallucinations: **31% of ambient notes vs. 20% of physician notes** (p = 0.01)
 - Quality: physician notes slightly higher overall, more accurate, more
   internally consistent; ambient notes more thorough but less succinct.
+
+---
+
+## 4. NEJM AI — first randomized trial (preprint open access; published version paywalled)
+
+**Citation:** Lukac, P. J., Turner, W., Vangala, S., Chin, A. T., Khalili, J.,
+Shih, Y.-C. T., Sarkisian, C., Cheng, E. M., Mafi, J. N. "Ambient AI Scribes in
+Clinical Practice: A Randomized Trial." *NEJM AI* 2(12) (Nov 26, 2025).
+DOI: 10.1056/AIoa2501000. Link: https://ai.nejm.org/doi/abs/10.1056/AIoa2501000
+Open-access preprint ("A Randomized-Clinical Trial of Two Ambient AI Scribes:
+Measuring Documentation Efficiency and Physician Burnout"), *medRxiv*, Jul 11,
+2025, DOI: 10.1101/2025.07.10.25331333:
+https://www.medrxiv.org/content/10.1101/2025.07.10.25331333
+PMC (published): https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/
+
+**Design (verified):** pragmatic three-arm RCT at a large California academic
+health system; **238 physicians across 14 specialties** randomized 1:1:1 to
+Microsoft DAX Copilot (n=79), Nabla (n=79), or usual-care control (n=80);
+intervention Nov 4 2024 – Jan 3 2025. Described as the first randomized trial to
+rigorously evaluate ambient AI scribes.
+
+**Verified results used in the brief:**
+- Time-in-note: **Nabla −9.5%** vs. control (95% CI −17.2% to −1.8%, p=0.02);
+  DAX −1.7% (n.s., p=0.66). Absolute: control −18s, DAX −23s, Nabla −41s
+  (4m30s → 3m49s).
+- Well-being (any scribe vs. control): total Mini-Z **+2.76** (95% CI +1.41 to
+  +4.10, p<0.001); task load **−35.8** (p=0.01); work exhaustion **−0.27** on a
+  0–4 scale (p=0.01).
+- Accuracy: clinically significant inaccuracies reported "occasionally"
+  (≈2.7–2.8 on a 5-point scale).
+
+*Note:* the medRxiv preprint and the published NEJM AI article are the same
+study. A separate pragmatic well-being RCT also appeared in *NEJM AI* in 2025
+(DOI 10.1056/AIoa2500945) — design noted in coverage as a stepped-wedge trial of
+~66 practitioners across two states over 24 weeks; specific outcome figures not
+captured here (paywalled), so it is referenced only as additional randomized
+evidence.
