@@ -1,7 +1,8 @@
 # CLAUDE.md — Synthesis
 
-This folder holds the **unified report** that integrates the five research
-blocks in `../research/` into one coherent narrative for the workshop.
+This folder holds the **unified report** that integrates the eight research
+blocks in `../research/` (and points to the `../toolkit/` capstone) into one
+coherent narrative for the workshop.
 
 ## Deliverable
 
@@ -10,7 +11,8 @@ blocks in `../research/` into one coherent narrative for the workshop.
 1. Opens with an **executive summary** for medical leaders (1 page).
 2. Tells a connected story across the blocks rather than restating each one:
    foundations → diagnostics → discovery/precision → workflow/operations →
-   ethics/governance.
+   practitioners → doctor–patient relationship → hospitals/health systems →
+   ethics/governance, ending at the vendor-evaluation toolkit.
 3. Surfaces **cross-cutting themes** (e.g., the benchmark-vs-bedside gap,
    validation, equity, human-in-the-loop, change management).
 4. Offers a candid **"signal vs. hype"** read: what is proven, what is

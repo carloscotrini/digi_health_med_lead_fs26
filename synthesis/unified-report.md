@@ -14,6 +14,8 @@ But the recurring lesson across every block is a gap between the headline and th
 
 For leaders, the implication is not "wait" and not "buy everything." It is to **match deployment to evidence**. Adopt confidently where prospective, external, outcomes-grade evidence exists (ambient scribes; diabetic-retinopathy screening; AI-supported mammography; AI-ECG; protein-structure and variant-interpretation tools for research). Pilot carefully where evidence is thinner (clinical decision support, operations, inbox drafting). And govern everything as a *lifecycle* — with local validation, human-in-the-loop accountability, subgroup-equity monitoring, version tracking, and a committee with the authority to pull a tool — because an AI system is not a static drug with a fixed label; it drifts, it can be updated after purchase, and its biases surface only when you look for them. The organizations that win will be the ones that invest as much in validation, integration, and change management as in the technology itself.
 
+The hardest questions, though, are not about the technology but about **people and institutions**. The reassuring finding is that AI so far automates *tasks, not jobs* — a decade after "stop training radiologists," the workforce grew and faces a shortage; the unsettling one is an early **deskilling** signal, with endoscopists' unaided cancer-detection rate falling after routine AI use. AI can even draft communication that patients rate as *more empathetic* than physicians', yet ~60% of patients are uncomfortable with AI in their own care and trust dips when its use is disclosed. At the institution level, adoption is racing ahead of proof: **no audited, system-scale ROI exists yet**, and most quoted savings are consultancy models. The throughline is the same — the value and the risk are organizational, not technical — which is why the day ends with a hands-on **vendor-evaluation toolkit** that turns all of this into a procurement decision.
+
 ---
 
 ## 2. A Connected Narrative
@@ -42,6 +44,18 @@ The most consequential *near-term* effect is not a diagnostic moonshot — it is
 
 Two contrasting lessons frame the rest. On clinical decision support, an RCT found that handing physicians GPT-4 *did not* improve their diagnostic accuracy even though the model alone outscored them — capability does not transfer without workflow design. And the canonical cautionary tale is the **Epic Sepsis Model**: deployed widely, then found in independent validation to have AUC 0.63 (vs. claimed 0.76–0.83) and ~33% sensitivity, drowning clinicians in alerts. Its mirror image, **TREWS**, cut sepsis mortality — but only because clinicians acted on the alerts. **Outcomes come from the sociotechnical system, not the model.**
 
+### Augmentation, not replacement — but watch deskilling (The Future of Practitioners)
+
+The fear that AI will replace clinicians is, so far, contradicted by the best base rate we have: a decade after Geoffrey Hinton said we should "stop training radiologists," the U.S. radiologist workforce *grew* and now faces a shortage with rising demand and pay. AI automates *tasks*, not *jobs*. The genuinely new worry runs the other way — **deskilling**: in a 2025 multicentre study, experienced endoscopists' unaided adenoma detection fell from 28.4% to 22.4% after routine AI assistance — the first real-world signal that the tool may erode the unaided baseline (one observational study: credible enough to manage, not settled). The clinician's role migrates toward judgment, communication, and *supervising the machine* — yet >75% of students report no formal AI training. Plan for task redistribution, fund AI literacy, and deliberately preserve "AI-off" practice so skills don't silently decay.
+
+### The relationship at the center of medicine (Doctor–Patient Relationship)
+
+AI now touches the clinical relationship from three directions — it drafts the messages patients read, sits in the exam room as an ambient scribe, and answers patients' questions before they arrive. The surprise in the data: clinician panels, and even actual cancer patients, rate AI-drafted replies as *more empathetic* than physicians' — but only in **text**, judged by proxies, with length confounding warmth, so the honest reading is "AI can write text that *reads* as empathetic," not "AI out-cares your doctor." Against this, ~60% of Americans are uncomfortable with AI in their own care, and trust *drops* when AI use is disclosed — a structural "transparency dilemma," now colliding with new disclosure laws and a class action alleging non-consented ambient recording. The leader's task is *how* to disclose (paired with clear human accountability), where to keep a human, and to measure trust and continuity — not just throughput.
+
+### Adoption is outrunning proof (Hospitals & Health Systems)
+
+At the institution level, ~75% of U.S. health systems now report using AI, but the financial case is far softer than the adoption curve: the headline macro savings ($60–120B/yr) are consultancy *models*, system "wins" are largely self-reported, and **no audited, peer-reviewed demonstration of system-scale ROI yet exists**. The best-evidenced wins are administrative (documentation, capacity/flow); workforce impact is reskilling in a labor-short sector, not layoffs; and 60–80% of true cost is integration, training, change management, and monitoring — the parts vendors don't quote. The "AI front door" can widen access or harden a two-tier system. The repeated lesson: outcomes come from the sociotechnical system and governance, so the institution must stand up a governance committee, local validation, and monitoring *before* it scales.
+
 ### What leaders must govern (Ethics, Safety, Regulation & Governance)
 
 This is where accountability lands on medical leaders, not data scientists. **Bias** is the first duty: Obermeyer et al. showed a care-management algorithm covering ~200M people was racially biased because it used cost as a proxy for need; LLMs steer identical cases toward different care based on demographic labels alone. Bias is invisible at the accuracy headline and surfaces only on stratified, post-deployment monitoring.
@@ -52,7 +66,7 @@ This is where accountability lands on medical leaders, not data scientists. **Bi
 
 ## 3. Cross-Cutting Themes
 
-Five patterns recur in every block and should anchor every adoption decision:
+Six patterns recur in every block and should anchor every adoption decision:
 
 - **The benchmark-vs-bedside gap.** Exam scores, AUCs, and contest wins are *capability* signals, not *readiness* signals. LLMs drop 30+ points from exams to clinical-competence tasks; dermatology and lung-nodule models fade outside their training distribution; AI-discovered drugs ace Phase 1 but not Phase 2. Treat headline numbers as marketing until proven otherwise.
 - **The primacy of prospective and external validation.** The most trustworthy results in the entire evidence base are the prospective/randomized ones (MASAI, EAGLE, EchoNet-RCT, LumineticsCore, TREWS). Retrospective accuracy does not predict performance on *your* patients, *your* scanners, *your* workflow. Local validation before go-live is non-negotiable.
@@ -60,6 +74,7 @@ Five patterns recur in every block and should anchor every adoption decision:
 - **Human-in-the-loop.** Scribes hallucinate, coding AI is sub-50% alone, chatbots overprescribe, LLMs are overconfident and adversarially fragile. Current evidence justifies *augmentation* with clinician verification and clear accountability — not autonomy (with narrow, heavily validated exceptions like diabetic-retinopathy screening).
 - **Change management and the sociotechnical system.** The Epic/TREWS contrast and the GPT-4 decision-support RCT make the point bluntly: outcomes come from integration, training, and clinician response — not the algorithm. Budget for the workflow, not just the license.
 - **"Cleared ≠ outcomes-proven" and "lifecycle, not purchase."** Regulatory clearance reflects the manufacturer's claimed use on a predicate, not benefit in your setting; PCCPs let models change after purchase; performance drifts silently. Governance is a continuous process.
+- **Augmentation over replacement — and protect the human core.** AI automates tasks, not jobs (the radiology decade is the base rate), but it can quietly *deskill* clinicians and commoditize the doctor–patient relationship. Capture the productivity *and* defend the unaided skill and the human connection — direct the "gift of time" toward patients, not only throughput.
 
 ---
 
@@ -68,8 +83,8 @@ Five patterns recur in every block and should anchor every adoption decision:
 | Status | What it covers | Why |
 |---|---|---|
 | **Proven (signal)** | AlphaFold protein-structure prediction & design (Nobel 2024); AI-supported mammography (MASAI RCT); autonomous diabetic-retinopathy screening (LumineticsCore); AI-ECG / echo (EAGLE, EchoNet-RCT); ambient documentation reducing burnout (Kaiser, 6-system study); AlphaMissense for variant prioritization | Prospective/randomized clinical evidence, large-scale real-world deployment, or undisputed scientific validation |
-| **Emerging (watch & pilot)** | Pathology/radiology foundation models (Virchow, UNI, CheXagent); conversational diagnostic AI (AMIE); LLM clinical decision support & inbox drafting; AI command centers & revenue-cycle automation; digital twins for trial control arms; multi-omics stratification; agentic/reasoning systems | Strong retrospective results or promising but mostly simulated/single-site/case-study evidence; value depends on integration and local validation |
-| **Overstated (hype)** | "AI-discovered" as a quality stamp (no approved drug; Phase 2 unchanged); LLM exam scores as proof of clinical readiness; autonomous dermatology apps; "individual digital-twin treatment selection"; "personalize everything"; plug-and-play decision support that lifts clinician performance without workflow design | Benchmark/marketing claims that outrun prospective evidence, ignore distribution shift, or assume capability transfers automatically to the bedside |
+| **Emerging (watch & pilot)** | Pathology/radiology foundation models (Virchow, UNI, CheXagent); conversational diagnostic AI (AMIE); LLM clinical decision support & inbox drafting; AI command centers & revenue-cycle automation; digital twins for trial control arms; multi-omics stratification; agentic/reasoning systems; AI-drafted patient messaging; AI "front doors"/navigation & capacity command centers (self-reported ROI); a dedicated clinical-AI oversight role | Strong retrospective results or promising but mostly simulated/single-site/case-study/self-reported evidence; value depends on integration and local validation |
+| **Overstated (hype)** | "AI-discovered" as a quality stamp (no approved drug; Phase 2 unchanged); LLM exam scores as proof of clinical readiness; autonomous dermatology apps; "individual digital-twin treatment selection"; "personalize everything"; plug-and-play decision support that lifts clinician performance without workflow design; "AI will replace radiologists/clinicians" and headcount-cut business cases; "AI is more empathetic than your doctor" (text-only, proxy-rated); consultancy macro-savings or self-reported wins treated as audited system-scale ROI | Benchmark/marketing claims that outrun prospective evidence, ignore distribution shift, or assume capability transfers automatically to the bedside |
 
 ---
 
@@ -83,6 +98,9 @@ Five patterns recur in every block and should anchor every adoption decision:
 5. **Govern AI as a lifecycle.** Budget and staff for continuous monitoring, drift detection, and version tracking (PCCPs mean models change after purchase). Monitor subgroup equity and upcoding/compliance from day one.
 6. **Invest in change management.** The larger cost is usually integration, training, and workflow redesign — and addressing realistic fears of deskilling and over-reliance.
 7. **Treat generative/LLM tools as the highest-uncertainty category** and scope them conservatively, with provenance/fact-checking and tight human control.
+8. **Protect against deskilling and defend the relationship.** Build periodic "AI-off" practice and skills audits, fund AI literacy for clinicians *and* faculty, design patient-facing AI disclosure paired with a clear human-accountability statement, and measure patient trust and continuity — not only throughput.
+9. **Plan workforce around redeployment, not layoffs**, and budget the full total cost of ownership (integration, training, change management, monitoring — often 60–80% of the real cost), not the license price. Treat vendor and consultancy ROI as unproven until validated locally.
+10. **Run every AI purchase through the vendor-evaluation toolkit.** Score each offer on the 10-dimension scorecard (evidence tier, regulatory status/PCCP, local validation, subgroup equity, integration, monitoring/lifecycle, data/IP, liability, total cost, vendor viability) to an explicit Adopt / Pilot / Decline decision — see `toolkit/vendor-evaluation/`.
 
 **Questions to carry into procurement and governance**
 - Was the model validated *prospectively* and *externally*, on patients like ours? Show the evidence tier, not just an AUC.
@@ -94,21 +112,26 @@ Five patterns recur in every block and should anchor every adoption decision:
 
 ---
 
-## 6. Draft One-Day Workshop Agenda
+## 6. Draft Workshop Agenda (one full day)
+
+*With blocks 06–08 and the vendor-evaluation capstone added, the content now fills a full day (~09:00–17:30). If time is tight, blocks 03 and 08 compress to lightning sessions, or the material splits cleanly into a 1.5-day format.*
 
 | Time | Session | Block | Focus |
 |---|---|---|---|
-| 09:00–09:15 | Welcome & framing | — | Why medical leaders own this; the day's through-line: capability vs. clinical value |
-| 09:15–10:15 | Foundations: what modern AI actually is | 01 | Foundation models, LLMs, multimodal/generative AI; the benchmark-vs-bedside gap; agents & reasoning |
-| 10:15–10:30 | Break | — | |
-| 10:30–11:30 | Diagnostics & imaging: AI's deepest track record | 02 | MASAI, retinopathy, AI-ECG; second-reader vs. autonomous; distribution shift & automation bias; "cleared ≠ proven" |
-| 11:30–12:30 | Discovery, genomics & precision medicine | 03 | AlphaFold/Nobel; the two-speed reality; "AI-discovered" is not a quality stamp; genetics as the success predictor |
+| 09:00–09:15 | Welcome & framing | — | Why leaders own this; the through-line: capability vs. clinical value |
+| 09:15–10:00 | What modern AI actually is | 01 | Foundation models, LLMs, multimodal/generative; reasoning & agents; benchmark-vs-bedside |
+| 10:00–10:45 | Diagnostics & imaging | 02 | MASAI, retinopathy, AI-ECG; automation bias; "cleared ≠ proven" |
+| 10:45–11:00 | Break | — | |
+| 11:00–11:40 | Discovery, genomics & precision medicine | 03 | AlphaFold/Nobel; the two-speed reality; "AI-discovered" ≠ quality stamp |
+| 11:40–12:30 | Clinical workflow & operations | 04 | Ambient scribes (near-term ROI); decision support; the Epic/TREWS lesson |
 | 12:30–13:30 | Lunch | — | |
-| 13:30–14:30 | Clinical workflow & operations | 04 | Ambient scribes (strongest near-term ROI); decision support; the Epic/TREWS lesson; operations & equity |
-| 14:30–15:30 | Ethics, safety, regulation & governance | 05 | Bias, validation standards, FDA/EU AI Act, privacy/liability; building a governance committee |
-| 15:30–15:45 | Break | — | |
-| 15:45–16:45 | Synthesis & decision workshop | All | Cross-cutting themes; signal-vs-hype triage of a real candidate tool; vendor-question checklist exercise |
-| 16:45–17:00 | Close & commitments | — | Each participant's first governance/adoption action |
+| 13:30–14:15 | The future of the profession | 06 | Augmentation vs. replacement; the deskilling signal; the changing role; education |
+| 14:15–15:00 | The doctor–patient relationship | 07 | The empathy paradox; trust & disclosure; the "third party in the room" |
+| 15:00–15:15 | Break | — | |
+| 15:15–15:55 | Hospitals & health systems | 08 | Workforce, operations at scale, the ROI question, the AI front door |
+| 15:55–16:35 | Ethics, safety, regulation & governance | 05 | Bias, validation standards, FDA/EU AI Act; building a governance committee |
+| 16:35–17:20 | Capstone: choosing & evaluating vendor AI | Toolkit | The scorecard + the "SepsisSentinel AI" exercise; signal-vs-hype triage |
+| 17:20–17:30 | Close & commitments | — | Each leader's first governance/adoption action |
 
 ---
 
@@ -164,3 +187,25 @@ Five patterns recur in every block and should anchor every adoption decision:
 - [A New Legal Standard for Medical Malpractice (ALI) — JAMA, 2025](https://www.ali.org/news/articles/new-legal-standard-medical-malpractice)
 - [WHO ethics and governance guidance for large multi-modal models — WHO, 2024](https://www.who.int/publications/i/item/9789240084759)
 - [CHAI Assurance Lab Certification and 'Nutrition Label' for Health AI — CHAI, 2024](https://www.chai.org/blog/chai-advances-assurance-lab-certification-and-nutrition-label-for-health-ai)
+
+### Blocks 06–08 (practitioners, relationship, hospitals) & the vendor-evaluation toolkit
+
+- [Endoscopist deskilling risk after exposure to AI in colonoscopy (Budzyń et al.) — The Lancet Gastroenterology & Hepatology, 2025](https://www.thelancet.com/journals/langas/article/PIIS2468-1253(25)00133-5/abstract)
+- [A decade after the "Godfather of AI" said radiologists were obsolete… (radiology workforce) — Fortune, 2026](https://fortune.com/2026/05/04/godfather-of-ai-geoffrey-hinton-radiologists-future-of-work-tech-ai-job-anxiety/)
+- [Clinical artificial intelligence—the case for a new physician role (Mahajan & Bates) — The Lancet Regional Health – Americas, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12595013/)
+- [Comparing Physician and AI Chatbot Responses to Patient Questions (Ayers et al.) — JAMA Internal Medicine, 2023](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2804309)
+- [AI chatbots versus human healthcare professionals: empathy meta-analysis (Howcroft et al.) — British Medical Bulletin, 2025](https://academic.oup.com/bmb/article/156/1/ldaf017/8293249)
+- [Patient perceptions of empathy in physician vs AI chatbot responses about cancer (Chen et al.) — npj Digital Medicine, 2025](https://www.nature.com/articles/s41746-025-01671-6)
+- [60% of Americans Would Be Uncomfortable With Provider Relying on AI in Their Own Health Care — Pew Research Center, 2023](https://www.pewresearch.org/science/2023/02/22/60-of-americans-would-be-uncomfortable-with-provider-relying-on-ai-in-their-own-health-care/)
+- [Users of social media and AI chatbots for health information… (usage; Oct 2025 survey) — Pew Research Center, 2026](https://www.pewresearch.org/science/2026/04/07/users-of-social-media-and-ai-chatbots-for-health-information-are-more-likely-to-say-they-are-convenient-than-accurate/)
+- [Ethics in Patient Preferences for AI-Drafted Responses to Electronic Messages (Cavalier et al.) — JAMA Network Open, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11897835/)
+- [The transparency dilemma: How AI disclosure erodes trust (Schilke & Reimann) — Org. Behavior and Human Decision Processes, 2025](https://www.sciencedirect.com/science/article/pii/S0749597825000172)
+- [New Class Action Targets Healthcare AI Recordings (Sharp HealthCare) — Fisher Phillips, 2025](https://www.fisherphillips.com/en/news-insights/new-class-action-targets-healthcare-ai-recordings.html)
+- [Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout (Olson et al.) — JAMA Network Open, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12492056/)
+- [Accuracy of online symptom assessment, LLMs, and laypeople for self-triage — npj Digital Medicine, 2025](https://www.nature.com/articles/s41746-025-01566-6)
+- [2025: The State of AI in Healthcare — Menlo Ventures, 2025](https://menlovc.com/perspective/2025-the-state-of-ai-in-healthcare/)
+- [Generative AI in healthcare: current trends and future outlook (modeled savings) — McKinsey, 2023–2024](https://www.mckinsey.com/industries/healthcare/our-insights/generative-ai-in-healthcare-current-trends-and-future-outlook)
+- [Hospital Capacity Command Centers: A Benchmarking Survey (Franklin et al.) — Joint Commission Journal on Quality and Patient Safety, 2023](https://www.sciencedirect.com/science/article/abs/pii/S1553725023000211)
+- [AI and digital health equity: a post-pandemic evidence synthesis — Frontiers in Digital Health, 2026](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1785700/full)
+- [FUTURE-AI: international consensus guideline for trustworthy AI in healthcare — BMJ, 2024/2025](https://www.bmj.com/content/388/bmj-2024-081554)
+- [ONC HTI-1 Final Rule (algorithm / predictive DSI transparency) — HealthIT.gov, 2024](https://www.healthit.gov/topic/laws-regulation-and-policy/health-data-technology-and-interoperability-certification-program)

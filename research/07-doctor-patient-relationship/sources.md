@@ -10,9 +10,9 @@ auth-walled host); recorded here as citation + abstract/summary.
 
 ---
 
-## Aydin/Sorin et al. — AI chatbots vs. human empathy (meta-analysis)
+## Howcroft et al. — AI chatbots vs. human empathy (meta-analysis)
 
-**Citation.** "AI chatbots versus human healthcare professionals: a systematic review and meta-analysis of empathy in patient care." *British Medical Bulletin* 156(1):ldaf017 (2025). https://academic.oup.com/bmb/article/156/1/ldaf017/8293249
+**Citation.** Howcroft A, Bennett-Weston A, Khan A, Griffiths J, Gay S, Howick J. "AI chatbots versus human healthcare professionals: a systematic review and meta-analysis of empathy in patient care." *British Medical Bulletin* 156(1):ldaf017 (2025). https://academic.oup.com/bmb/article/156/1/ldaf017/8293249 (byline confirmed 2026-05-21)
 
 **Status.** Paywalled — abstract/summary only. (medRxiv preprint exists: https://www.medrxiv.org/content/10.1101/2025.06.09.25329258v1)
 
@@ -26,11 +26,11 @@ nonverbal cues central to clinical empathy.
 
 ---
 
-## Mejia et al. — patient perceptions of empathy, cancer questions
+## Chen et al. — patient perceptions of empathy, cancer questions
 
-**Citation.** "Patient perceptions of empathy in physician and artificial intelligence
-chatbot responses to patient questions about cancer." *npj Digital Medicine* (2025).
-https://www.nature.com/articles/s41746-025-01671-6 (PubMed: https://pubmed.ncbi.nlm.nih.gov/40360673/)
+**Citation.** Chen D, Chauhan K, Parsa R, et al. "Patient perceptions of empathy in physician and artificial intelligence
+chatbot responses to patient questions about cancer." *npj Digital Medicine* (2025). doi:10.1038/s41746-025-01671-6.
+https://www.nature.com/articles/s41746-025-01671-6 (PubMed: https://pubmed.ncbi.nlm.nih.gov/40360673/; byline confirmed 2026-05-21)
 
 **Status.** Auth-walled host (redirected to IdP) — abstract/summary only.
 
@@ -43,14 +43,14 @@ clinician oversight*; messaging should be tailored to patient needs.
 
 ---
 
-## Tierney et al. — ambient AI scribes, burnout
+## Olson et al. — ambient AI scribes, burnout
 
-**Citation.** "Use of Ambient AI Scribes to Reduce Administrative Burden and Professional
-Burnout." *JAMA Network Open* (2025). https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2839542
-(PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12492056/)
+**Citation.** Olson KD, Meeker D, Troup M, et al. "Use of Ambient AI Scribes to Reduce Administrative Burden and Professional
+Burnout." *JAMA Network Open* 8(10):e2534976 (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC12492056/
 
-**Status.** PMC HTML available; a verified standalone PDF could not be fetched via
-automated routes — abstract/summary only here.
+**Status.** Byline corrected 2026-05-21 (an earlier draft mis-attributed this to "Tierney et al.").
+This is the same multi-system QI study cited in deep-dive 05. PMC HTML available; a verified
+standalone PDF could not be fetched via automated routes — abstract/summary only here.
 
 **Summary.** Quality-improvement study, 263 physicians/APPs across 6 health systems.
 After 30 days with an ambient AI scribe, ambulatory burnout fell from **51.9% to 38.8%**,
@@ -60,14 +60,20 @@ Uncontrolled QI design with self-reported outcomes; supports but does not prove 
 
 ---
 
-## Verification notes on secondary-sourced figures
+## Verification notes (updated 2026-05-21)
 
-- **Duke Health disclosure experiment (reported Mar 2025).** ~1,400 patients; AI-drafted
-  messages rated ~0.30 points higher (5-pt scale) than clinician-drafted; satisfaction fell
-  ~0.1 points when AI use was disclosed; high overall satisfaction either way. Figures from
-  Duke/MedicalXpress coverage (https://medicalxpress.com/news/2025-03-patients-affinity-ai-messages-technology.html);
-  confirm against the primary publication before workshop use.
-- **Pew late-2024 chatbot-usage figure (~1 in 4 adults; ~40% under 35).** From secondary
-  reporting; confirm against the primary Pew release before publication.
-- **Sharp HealthCare class action (Nov 2025).** Allegations only (unproven); cited as a
-  governance cautionary example, not established fact.
+- **Duke Health disclosure experiment — now primary-sourced.** Peer-reviewed publication:
+  Cavalier JS, Chowdhury A, et al. "Ethics in Patient Preferences for Artificial Intelligence–Drafted
+  Responses to Electronic Messages." *JAMA Network Open* (Mar 11, 2025). PMID 40067301;
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC11897835/ . >1,400 Duke patients across three clinical
+  scenarios; AI-drafted messages preferred by ~0.30 points (5-pt scale); preference diminished but
+  not erased once AI involvement was disclosed.
+- **Pew chatbot-usage figures — corrected and primary-sourced.** The earlier "late-2024 / ~1 in 4 /
+  ~40% under 35" framing was inaccurate. Verified Pew survey conducted **October 2025** (published
+  2026): ~22% of U.S. adults at least sometimes use AI chatbots for health information; 32% of adults
+  ages 18–29 (vs. 16% of 50–64 and 10% of 65+).
+  https://www.pewresearch.org/science/2026/04/07/users-of-social-media-and-ai-chatbots-for-health-information-are-more-likely-to-say-they-are-convenient-than-accurate/
+- **Sharp HealthCare class action — confirmed (still unproven allegations).** Filed Nov 26, 2025;
+  plaintiff Jose Saucedo; ambient-AI vendor Abridge (partnership announced Apr 2025); alleges 100,000+
+  patients recorded without all-party consent (California CIPA/CMIA) and false consent statements
+  auto-inserted into charts. Cited as a governance cautionary example, not established fact.
