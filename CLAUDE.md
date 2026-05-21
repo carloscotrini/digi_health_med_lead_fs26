@@ -32,6 +32,9 @@ professionals and healthcare decision-makers who are **not** AI specialists.
 - `research/<NN-block-name>/report.md` — one research summary per thematic block.
 - `research/<NN-block-name>/CLAUDE.md` — scope and instructions for that block.
 - `synthesis/unified-report.md` — integrated cross-block narrative.
+- `deep-dives/<NN-topic>/report.md` — focused follow-up brief on a single
+  topic, with the primary paper(s) saved alongside it (open-access PDFs as
+  `paper*.pdf`; paywalled ones as a citation + abstract in `sources.md`).
 - Every folder carries a `CLAUDE.md` describing its purpose.
 - Markdown for all documents. Keep reports skimmable: headers, short
   paragraphs, bulleted takeaways, and a clear sources list.
