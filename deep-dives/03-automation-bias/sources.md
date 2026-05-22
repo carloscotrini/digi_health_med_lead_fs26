@@ -1,5 +1,11 @@
 # Sources — Automation bias in medical AI
 
+**PDF download status:** the two open-access papers are saved locally —
+`paper-goddard-jamia-2012.pdf` and `paper-prinster-radiology-2024.pdf`. The
+anchor study (Dratsch et al., *Radiology* 2023) is paywalled and Cloudflare-
+protected on RSNA, so no PDF could be retrieved; its abstract and verified
+figures are captured below.
+
 ## Primary source (paywalled — abstract only)
 
 **Dratsch T, Chen X, Rezazade Mehrizi M, Kloeckner R, Mähringer-Kunz A, Püsken M, Baeßler B, Sauer S, Maintz D, Pinto dos Santos D.**
@@ -54,11 +60,14 @@ PubMed: https://pubmed.ncbi.nlm.nih.gov/21685142/
 support; documents errors of commission and omission and notes that decision
 support, while improving performance overall, introduces new errors that are
 often unrecognized.
+**Saved locally as `paper-goddard-jamia-2012.pdf`** (open access; verified PDF, 7 pages).
 
-**Prinster D, Mahmood A, Yi PH, Huang C-M, et al.** "Care to Explain? AI
+**Prinster D, Mahmood A, Saria S, Jeudy J, Lin CT, Yi PH, Huang C-M.** "Care to Explain? AI
 Explanation Types Differentially Impact Chest Radiograph Diagnostic Performance
-and Physician Trust in AI." *Radiology* (2024).
+and Physician Trust in AI." *Radiology* 313(2):e233261 (2024). DOI: 10.1148/radiol.233261.
+Open access via PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11605106/
 RSNA news summary: https://www.rsna.org/news/2024/november/ai-influences-diagnostic-decisions
+**Saved locally as `paper-prinster-radiology-2024.pdf`** (open access; verified PDF, ~1.6 MB).
 — Multi-site reader study (220 physicians, 8 chest X-ray cases). When AI advice
 was incorrect, *local* feature-highlighting explanations led to lower accuracy
 (~23.6%) than *global* prototype explanations (~26.1%); physicians rapidly
