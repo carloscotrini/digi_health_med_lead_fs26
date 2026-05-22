@@ -110,6 +110,23 @@ f/h). [HHS, "Fact Sheet: Voluntary Commitments from Leading Healthcare Companies
 to Harness the Potential and Manage the Risks Posed by AI," 2023; FAVES embedded
 in ONC HTI-1, 2024].
 
+## Human-factors & interaction design (for dimension k)
+
+How an AI is *presented* — explanation type, confidence/uncertainty, and where
+it sits in the workflow — measurably changes clinician performance and trust, so
+the interaction must be designed and tested, not assumed. Two anchors: the
+**FDA's human-factors / usability-engineering** expectations for medical devices
+(evidence that the device can be used safely *as presented*), and the HCI
+**"Guidelines for Human-AI Interaction"** (Amershi et al., CHI 2019; 18 design
+guidelines — e.g., make clear what the system can do, show contextually relevant
+information, support efficient correction). *What it gives a buyer:* the basis to
+ask dimension (k) — "show me the human-factors / reader testing of how clinicians
+use this output, *including when the AI is wrong*." See **deep-dive 08 (human–AI
+teaming)** for the underlying evidence (Prinster, Jabbour, Gaube, Fogliato,
+Buçinca, Bansal). [FDA, *Applying Human Factors and Usability Engineering to
+Medical Devices*, 2016; Amershi et al., "Guidelines for Human-AI Interaction,"
+*CHI*, 2019].
+
 ---
 
 ## Sources
@@ -122,3 +139,5 @@ in ONC HTI-1, 2024].
 - WHO. "Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models" (2024). https://www.who.int/publications/i/item/9789240084759
 - ONC/HHS. "Health Data, Technology, and Interoperability: Certification Program Updates, Algorithm Transparency, and Information Sharing (HTI-1)" (final rule, 2024). https://www.federalregister.gov/documents/2024/01/09/2023-28857/health-data-technology-and-interoperability-certification-program-updates-algorithm-transparency-and
 - HHS. "Fact Sheet: Biden-Harris Administration Announces Voluntary Commitments from Leading Healthcare Companies to Harness the Potential and Manage the Risks Posed by AI" (2023). https://www.hhs.gov/about/news/2023/12/14/fact-sheet-biden-harris-administration-announces-voluntary-commitments-leading-healthcare-companies-harness-potential-manage-risks-posed-ai.html
+- Amershi, S. et al. "Guidelines for Human-AI Interaction." *CHI* (2019). https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/
+- FDA. "Applying Human Factors and Usability Engineering to Medical Devices" (final guidance, 2016). https://www.fda.gov/regulatory-information/search-fda-guidance-documents/applying-human-factors-and-usability-engineering-medical-devices

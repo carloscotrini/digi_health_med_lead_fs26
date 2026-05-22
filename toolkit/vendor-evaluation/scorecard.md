@@ -19,6 +19,7 @@ honest score is usually **Missing**. Use the decision flow at the bottom.*
 | h | **Liability & contract terms** | Who is liable when the model is wrong? Indemnification, warranty, performance SLAs? | ☐ S ☐ A ☐ W ☐ M | Vendor accepts meaningful warranty/indemnity; SLAs with remedies; no clause making us solely liable for the model's errors. |
 | i | **Total cost of ownership** | Beyond licence: integration, training, change management, monitoring staff, exit costs? | ☐ S ☐ A ☐ W ☐ M | A full 3–5 yr TCO including integration, clinician training, governance/monitoring effort, and data-export/exit terms. |
 | j | **Vendor viability** | Funding, install base, reference customers like us, support, roadmap, what happens if you're acquired? | ☐ S ☐ A ☐ W ☐ M | Stable funding, comparable reference sites we can call, support model, and continuity/source-escrow terms. |
+| k | **AI presentation & reliance design** | How is the output shown — explanation type, confidence/uncertainty, and *when* in the workflow? Was it human-factors / reader-tested, including on cases where the AI is **wrong**? | ☐ S ☐ A ☐ W ☐ M | Presentation validated with clinicians (reader / human-factors study); shows calibrated confidence and defers or flags low-confidence cases; placed to avoid anchoring (e.g., after the clinician's read, or on demand); evidence that clinicians don't follow the AI when it's wrong. Saliency "highlights" with no human-factors testing = Weak. (See deep-dive 08.) |
 
 > Reading the scorecard: clinical evidence (a), local validation (c), and equity
 > (d) are **gates** — a *Missing* here should block adoption regardless of the
@@ -34,7 +35,7 @@ honest score is usually **Missing**. Use the decision flow at the bottom.*
 3. **Yes, and a local validation plan (c), monitoring/ownership (f), acceptable data/IP (g) and liability (h) terms are in place?**
    - **Yes → Adopt** (go-live gated on passing local validation).
    - **Partially → Pilot:** proceed in shadow/limited mode, fix the gaps, re-score before scale-up.
-4. **No clear human decision-maker or no rollback path (e, f)? →** stay at **Pilot** until fixed.
+4. **No clear human decision-maker, no rollback path, or no human-factors testing of how the AI is presented (e, f, k)? →** stay at **Pilot** until fixed.
 
 ## Automatic red flags (any one → do not adopt as-is)
 
@@ -46,3 +47,4 @@ honest score is usually **Missing**. Use the decision flow at the bottom.*
 - **Vague regulatory wording** ("FDA registered", "AI-validated") instead of a precise cleared intended use — or a cleared use that *doesn't match* how you'd deploy it.
 - **Our data is used to train their model** with no enforceable opt-out, or data-use terms buried in fine print.
 - Headline accuracy (e.g., **"97% accurate"**) with no denominator, population, or comparator.
+- **No human-factors / reader testing of how the AI is presented** — especially no evidence of how clinicians behave when the AI is *wrong*; "explanations" are saliency highlights only.

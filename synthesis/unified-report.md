@@ -30,7 +30,7 @@ The capability is peer-reviewed, not marketing: AMIE, a diagnostic-dialogue LLM,
 
 Diagnostics is AI's deepest track record and most regulated arena. The strongest evidence anywhere is the **MASAI** trial in Sweden: a prospective, population-based RCT of 105,000+ women in which AI-supported mammography reading detected ~29% more cancers without raising false positives, while cutting radiologist screen-reading workload by ~44%, and ultimately met its interval-cancer endpoint. Other prospectively validated wins: **LumineticsCore** (the first autonomous diagnostic AI, for diabetic retinopathy, with real-world equity gains), **EAGLE** and **EchoNet-RCT** in cardiology (AI-ECG and echo assessment matching or beating humans in randomized data).
 
-But the gradient is steep. Pathology foundation models (Virchow, UNI) show strong *retrospective* generalization yet lack prospective validation. Dermatology classifiers that beat dermatologists in contests underperform in the real world and underrepresent darker skin tones. And the field's signature failure modes appear here first: **distribution shift** (specificity drops up to ~24 points on outside data), **automation bias** (a wrong AI suggestion dropped experienced radiologists' accuracy from ~82% to ~46%), and the blunt fact that **"cleared" ≠ "outcomes-proven."**
+But the gradient is steep. Pathology foundation models (Virchow, UNI) show strong *retrospective* generalization yet lack prospective validation. Dermatology classifiers that beat dermatologists in contests underperform in the real world and underrepresent darker skin tones. And the field's signature failure modes appear here first: **distribution shift** (specificity drops up to ~24 points on outside data), **automation bias** (a wrong AI suggestion dropped experienced radiologists' accuracy from ~82% to ~46%), and the blunt fact that **"cleared" ≠ "outcomes-proven."** These failure modes make the *interface* a first-class safety concern: how AI advice is shown — the explanation type, whether calibrated confidence is displayed, and *when* in the workflow it appears — determines whether the human–AI team beats either alone, and "explanations" are no cure (saliency highlights failed to undo the harm of a biased model in a 457-clinician study). Designing and human-factors-testing the interaction is itself part of safe deployment.
 
 ### A two-speed revolution (Drug Discovery, Genomics & Precision Medicine)
 
@@ -66,7 +66,7 @@ This is where accountability lands on medical leaders, not data scientists. **Bi
 
 ## 3. Cross-Cutting Themes
 
-Six patterns recur in every block and should anchor every adoption decision:
+Seven patterns recur in every block and should anchor every adoption decision:
 
 - **The benchmark-vs-bedside gap.** Exam scores, AUCs, and contest wins are *capability* signals, not *readiness* signals. LLMs drop 30+ points from exams to clinical-competence tasks; dermatology and lung-nodule models fade outside their training distribution; AI-discovered drugs ace Phase 1 but not Phase 2. Treat headline numbers as marketing until proven otherwise.
 - **The primacy of prospective and external validation.** The most trustworthy results in the entire evidence base are the prospective/randomized ones (MASAI, EAGLE, EchoNet-RCT, LumineticsCore, TREWS). Retrospective accuracy does not predict performance on *your* patients, *your* scanners, *your* workflow. Local validation before go-live is non-negotiable.
@@ -75,6 +75,7 @@ Six patterns recur in every block and should anchor every adoption decision:
 - **Change management and the sociotechnical system.** The Epic/TREWS contrast and the GPT-4 decision-support RCT make the point bluntly: outcomes come from integration, training, and clinician response — not the algorithm. Budget for the workflow, not just the license.
 - **"Cleared ≠ outcomes-proven" and "lifecycle, not purchase."** Regulatory clearance reflects the manufacturer's claimed use on a predicate, not benefit in your setting; PCCPs let models change after purchase; performance drifts silently. Governance is a continuous process.
 - **Augmentation over replacement — and protect the human core.** AI automates tasks, not jobs (the radiology decade is the base rate), but it can quietly *deskill* clinicians and commoditize the doctor–patient relationship. Capture the productivity *and* defend the unaided skill and the human connection — direct the "gift of time" toward patients, not only throughput.
+- **Design the interaction, not just the model.** Whether AI helps or harms a clinician depends on *how it is presented* — explanation type, calibrated confidence, deferral on hard cases, and who-goes-first — and on whether clinicians reach *appropriate reliance* (neither ignoring correct AI nor following wrong AI). Explanations are not a safety control; require human-factors / reader testing, including on cases where the AI is wrong (deep-dive 08).
 
 ---
 
@@ -83,8 +84,8 @@ Six patterns recur in every block and should anchor every adoption decision:
 | Status | What it covers | Why |
 |---|---|---|
 | **Proven (signal)** | AlphaFold protein-structure prediction & design (Nobel 2024); AI-supported mammography (MASAI RCT); autonomous diabetic-retinopathy screening (LumineticsCore); AI-ECG / echo (EAGLE, EchoNet-RCT); ambient documentation reducing burnout (Kaiser, 6-system study); AlphaMissense for variant prioritization | Prospective/randomized clinical evidence, large-scale real-world deployment, or undisputed scientific validation |
-| **Emerging (watch & pilot)** | Pathology/radiology foundation models (Virchow, UNI, CheXagent); conversational diagnostic AI (AMIE); LLM clinical decision support & inbox drafting; AI command centers & revenue-cycle automation; digital twins for trial control arms; multi-omics stratification; agentic/reasoning systems; AI-drafted patient messaging; AI "front doors"/navigation & capacity command centers (self-reported ROI); a dedicated clinical-AI oversight role | Strong retrospective results or promising but mostly simulated/single-site/case-study/self-reported evidence; value depends on integration and local validation |
-| **Overstated (hype)** | "AI-discovered" as a quality stamp (no approved drug; Phase 2 unchanged); LLM exam scores as proof of clinical readiness; autonomous dermatology apps; "individual digital-twin treatment selection"; "personalize everything"; plug-and-play decision support that lifts clinician performance without workflow design; "AI will replace radiologists/clinicians" and headcount-cut business cases; "AI is more empathetic than your doctor" (text-only, proxy-rated); consultancy macro-savings or self-reported wins treated as audited system-scale ROI | Benchmark/marketing claims that outrun prospective evidence, ignore distribution shift, or assume capability transfers automatically to the bedside |
+| **Emerging (watch & pilot)** | Pathology/radiology foundation models (Virchow, UNI, CheXagent); conversational diagnostic AI (AMIE); LLM clinical decision support & inbox drafting; AI command centers & revenue-cycle automation; digital twins for trial control arms; multi-omics stratification; agentic/reasoning systems; AI-drafted patient messaging; AI "front doors"/navigation & capacity command centers (self-reported ROI); a dedicated clinical-AI oversight role; human–AI teaming / appropriate-reliance interface design (explanation type, confidence/deferral, who-goes-first) | Strong retrospective results or promising but mostly simulated/single-site/case-study/self-reported evidence; value depends on integration and local validation |
+| **Overstated (hype)** | "AI-discovered" as a quality stamp (no approved drug; Phase 2 unchanged); LLM exam scores as proof of clinical readiness; autonomous dermatology apps; "individual digital-twin treatment selection"; "personalize everything"; plug-and-play decision support that lifts clinician performance without workflow design; "AI will replace radiologists/clinicians" and headcount-cut business cases; "AI is more empathetic than your doctor" (text-only, proxy-rated); consultancy macro-savings or self-reported wins treated as audited system-scale ROI; saliency / XAI "explanations" as a fix for over-reliance or biased models | Benchmark/marketing claims that outrun prospective evidence, ignore distribution shift, or assume capability transfers automatically to the bedside |
 
 ---
 
@@ -100,7 +101,8 @@ Six patterns recur in every block and should anchor every adoption decision:
 7. **Treat generative/LLM tools as the highest-uncertainty category** and scope them conservatively, with provenance/fact-checking and tight human control.
 8. **Protect against deskilling and defend the relationship.** Build periodic "AI-off" practice and skills audits, fund AI literacy for clinicians *and* faculty, design patient-facing AI disclosure paired with a clear human-accountability statement, and measure patient trust and continuity — not only throughput.
 9. **Plan workforce around redeployment, not layoffs**, and budget the full total cost of ownership (integration, training, change management, monitoring — often 60–80% of the real cost), not the license price. Treat vendor and consultancy ROI as unproven until validated locally.
-10. **Run every AI purchase through the vendor-evaluation toolkit.** Score each offer on the 10-dimension scorecard (evidence tier, regulatory status/PCCP, local validation, subgroup equity, integration, monitoring/lifecycle, data/IP, liability, total cost, vendor viability) to an explicit Adopt / Pilot / Decline decision — see `toolkit/vendor-evaluation/`.
+10. **Run every AI purchase through the vendor-evaluation toolkit.** Score each offer on the 11-dimension scorecard (evidence tier, regulatory status/PCCP, local validation, subgroup equity, integration, monitoring/lifecycle, data/IP, liability, total cost, vendor viability, and AI presentation & reliance design) to an explicit Adopt / Pilot / Decline decision — see `toolkit/vendor-evaluation/`.
+11. **Validate the interaction, not just the model.** Require human-factors / reader testing of how AI output is presented — explanation type, calibrated confidence/deferral, and workflow placement — *including on cases where the AI is wrong*; saliency "highlights" are not a safety control (deep-dive 08).
 
 **Questions to carry into procurement and governance**
 - Was the model validated *prospectively* and *externally*, on patients like ours? Show the evidence tier, not just an AUC.
@@ -109,6 +111,7 @@ Six patterns recur in every block and should anchor every adoption decision:
 - Is our patient data used to train your models? Can we contractually prohibit it? What are your breach and indemnification terms?
 - What is the post-deployment monitoring plan — named owners, metrics, drift thresholds, and a rollback trigger?
 - For drug/biotech partners: what is the *actual* trial data and the human genetic evidence for the target — not the "AI-discovered" label?
+- How is the AI's output presented (explanation type, confidence, *when* in the workflow), and was that tested with clinicians — including on cases where the AI is *wrong*?
 
 ---
 
@@ -120,7 +123,7 @@ Six patterns recur in every block and should anchor every adoption decision:
 |---|---|---|---|
 | 09:00–09:15 | Welcome & framing | — | Why leaders own this; the through-line: capability vs. clinical value |
 | 09:15–10:00 | What modern AI actually is | 01 | Foundation models, LLMs, multimodal/generative; reasoning & agents; benchmark-vs-bedside |
-| 10:00–10:45 | Diagnostics & imaging | 02 | MASAI, retinopathy, AI-ECG; automation bias; "cleared ≠ proven" |
+| 10:00–10:45 | Diagnostics & imaging | 02 | MASAI, retinopathy, AI-ECG; automation bias; designing for human–AI teamwork (deep-dive 08); "cleared ≠ proven" |
 | 10:45–11:00 | Break | — | |
 | 11:00–11:40 | Discovery, genomics & precision medicine | 03 | AlphaFold/Nobel; the two-speed reality; "AI-discovered" ≠ quality stamp |
 | 11:40–12:30 | Clinical workflow & operations | 04 | Ambient scribes (near-term ROI); decision support; the Epic/TREWS lesson |
@@ -130,7 +133,7 @@ Six patterns recur in every block and should anchor every adoption decision:
 | 15:00–15:15 | Break | — | |
 | 15:15–15:55 | Hospitals & health systems | 08 | Workforce, operations at scale, the ROI question, the AI front door |
 | 15:55–16:35 | Ethics, safety, regulation & governance | 05 | Bias, validation standards, FDA/EU AI Act; building a governance committee |
-| 16:35–17:20 | Capstone: choosing & evaluating vendor AI | Toolkit | The scorecard + the "SepsisSentinel AI" exercise; signal-vs-hype triage |
+| 16:35–17:20 | Capstone: choosing & evaluating vendor AI | Toolkit | The 11-dimension scorecard (incl. AI-presentation/reliance design) + the "SepsisSentinel AI" exercise; signal-vs-hype triage |
 | 17:20–17:30 | Close & commitments | — | Each leader's first governance/adoption action |
 
 ---
@@ -209,3 +212,15 @@ Six patterns recur in every block and should anchor every adoption decision:
 - [AI and digital health equity: a post-pandemic evidence synthesis — Frontiers in Digital Health, 2026](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1785700/full)
 - [FUTURE-AI: international consensus guideline for trustworthy AI in healthcare — BMJ, 2024/2025](https://www.bmj.com/content/388/bmj-2024-081554)
 - [ONC HTI-1 Final Rule (algorithm / predictive DSI transparency) — HealthIT.gov, 2024](https://www.healthit.gov/topic/laws-regulation-and-policy/health-data-technology-and-interoperability-certification-program)
+
+### Deep dives — human–AI teaming (design) & automation bias (failure mode)
+
+- [Care to Explain? AI Explanation Types Differentially Impact Chest Radiograph Diagnostic Performance and Physician Trust in AI (Prinster et al.) — Radiology, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11605106/)
+- [Measuring the Impact of AI in the Diagnosis of Hospitalized Patients (Jabbour et al.; saliency did not mitigate biased AI) — JAMA, 2023](https://jamanetwork.com/journals/jama/fullarticle/2812615)
+- [Enhancing the reliability and accuracy of AI-enabled diagnosis via complementarity-driven deferral to clinicians, CoDoC (Dvijotham et al.) — Nature Medicine, 2023](https://www.nature.com/articles/s41591-023-02437-x)
+- [Do as AI say: susceptibility in deployment of clinical decision-aids (Gaube et al.) — npj Digital Medicine, 2021](https://www.nature.com/articles/s41746-021-00385-9)
+- [Who Goes First? Influences of Human-AI Workflow on Decision Making in Clinical Imaging (Fogliato et al.) — ACM FAccT, 2022](https://dl.acm.org/doi/10.1145/3531146.3533193)
+- [To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI (Buçinca et al.) — CSCW, 2021](https://dl.acm.org/doi/10.1145/3449287)
+- [Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance (Bansal et al.) — CHI, 2021](https://dl.acm.org/doi/10.1145/3411764.3445717)
+- [Guidelines for Human-AI Interaction (Amershi et al.) — CHI, 2019](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/)
+- [Automation Bias in Mammography: The Impact of AI BI-RADS Suggestions on Reader Performance (Dratsch et al.) — Radiology, 2023](https://pubs.rsna.org/doi/full/10.1148/radiol.222176)

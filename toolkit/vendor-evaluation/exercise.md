@@ -55,7 +55,7 @@ terms: see Master Services Agreement, Schedule D.)*
 Working in your group:
 
 1. **Score it.** Run SepsisSentinel AI™ through every row of the scorecard
-   (a–j). Mark Strong / Adequate / Weak / Missing and note *why* in one line.
+   (a–k). Mark Strong / Adequate / Weak / Missing and note *why* in one line.
    Where the one-pager doesn't tell you, score what you can actually verify.
 2. **Trigger the red-flag list.** Check the one-pager against the scorecard's
    "automatic red flags." How many fire?
@@ -71,7 +71,7 @@ You have what most real buyers get: a glossy one-pager. That is the point.
 
 *Headline: this is a textbook **Decline-as-is / send-back** one-pager. It echoes
 the real Epic Sepsis Model cautionary tale (claimed AUC 0.76–0.83; AUC ~0.63 and
-~33% sensitivity on independent validation). At least six automatic red flags
+~33% sensitivity on independent validation). At least eight automatic red flags
 fire.*
 
 ### Red flags, walked through
@@ -88,11 +88,13 @@ fire.*
 | (h) Liability | (silent) | No warranty, indemnity, or SLA mentioned — risk sits entirely with you. **Missing.** |
 | (i) TCO | "One flat per-bed licence" | Ignores integration, training, change management, monitoring staff, and exit costs. **Weak.** |
 | (j) Vendor viability | (silent) | No reference sites, funding, install base, or continuity terms. **Weak/Missing.** |
+| (k) AI presentation & reliance design | "Your clinicians will love it" | **No human-factors / reader testing.** Nothing on explanation type, confidence, who-goes-first, or how clinicians behave when the model is wrong — "they'll love it" is a vibe, not evidence. **Missing.** |
 
 **Automatic red flags that fire:** retrospective single-site only (a); no subgroup
 data (d); no monitoring/drift/rollback (f); continuously-learning model with no
 PCCP/monitoring (f); vague regulatory wording (b); our data trains their model
-(g); headline accuracy with no denominator (a). **Seven.**
+(g); headline accuracy with no denominator (a); and no human-factors testing of
+how the AI is presented (k). **Eight.**
 
 ### The three questions to ask first
 
