@@ -240,15 +240,16 @@ governance" punchline.)*
   can *act* on the EHR or order systems needs hard access controls, audit
   trails, human override, and a governance committee with **rollback
   authority** — before it scales.
-- ⚠️ **Verify before presenting.** Unlike the rest of this outline, the
-  alignment-faking / shutdown-resistance sources are **not yet in this repo**.
-  See *Sources → to verify*. Present them carefully or commission a deep-dive
-  brief first (the repo already has the adjacent, repo-backed finding on
-  unfaithful reasoning in `deep-dives/01-reasoning-models/`).
+- **Honesty caveat (say it out loud).** These are **frontier, non-clinical,
+  mostly non-peer-reviewed** findings from **constructed test harnesses**
+  designed to elicit the behavior — **not** evidence that today's clinical tools
+  resist shutdown. The full brief, with verified figures and the medical-
+  governance translation, is in `deep-dives/09-fake-alignment-shutdown/`.
 
 *Source map: `deep-dives/08-human-ai-teaming/` (UI); `deep-dives/03-automation-bias/`;
 `research/06-future-of-practitioners/`; `deep-dives/01-reasoning-models/`;
-frontier-safety items flagged to verify.*
+`deep-dives/09-fake-alignment-shutdown/` (alignment faking, scheming, shutdown
+resistance — verified sources).*
 
 ---
 
@@ -340,7 +341,7 @@ CHAI). Offer her these as optional connective tissue; don't script her content.
 | UI considerations | `deep-dives/08` | Prinster, *Radiology*, 2024 |
 | Automation bias | `deep-dives/03` | Dratsch, *Radiology*, 2023 |
 | Predictions on the future | `research/01`, `research/06` | Topol, 2024; Chen/Anthropic, 2025 |
-| Fake-alignment & shutdown resistance | **not in repo — verify** | see *Sources → to verify* |
+| Fake-alignment & shutdown resistance | `deep-dives/09-fake-alignment-shutdown` | Greenblatt et al. (Anthropic/Redwood), 2024; Palisade, 2025 |
 
 ---
 
@@ -387,12 +388,16 @@ reference lists.*
 - [Reasoning Models Don't Always Say What They Think (Chen et al./Anthropic) — 2025](https://www.anthropic.com/research/reasoning-models-dont-say-think)
 - [Eric Topol: AI Will Usher In a Whole New Era in Medicine — 2024](https://www.hcinnovationgroup.com/imaging/article/55246755/eric-topol-ai-will-usher-in-a-whole-new-era-in-medicine)
 
-### To verify (not yet in this repo)
+### Fake-alignment & shutdown resistance
 
-These back the *fake-alignment & shutdown-resistance* topic. They are real,
-recent AI-safety results but are **frontier, non-medical, and not peer-reviewed
-here** — verify and consider a dedicated deep-dive before presenting:
+Now backed by `deep-dives/09-fake-alignment-shutdown/` (full citations, verified
+figures, and verification status in that brief's `sources.md`). These are real,
+recent AI-safety results but remain **frontier, non-clinical, and mostly
+non-peer-reviewed**, from **constructed test harnesses** — present them with the
+honesty caveat in Block 4(d):
 
-- Alignment faking in large language models — Anthropic & Redwood Research (2024).
-- Shutdown-resistance / sabotage in controlled agent evaluations — Palisade Research (2025).
-- Frontier models capable of in-context scheming — Apollo Research (2024).
+- Alignment faking in large language models — Anthropic & Redwood Research (2024). arXiv:2412.14093.
+- Frontier models are capable of in-context scheming — Apollo Research (2024). arXiv:2412.04984.
+- Shutdown resistance in reasoning models — Palisade Research (2025).
+- Agentic misalignment: how LLMs could be insider threats — Anthropic (2025).
+- Detecting and reducing scheming in AI models — OpenAI & Apollo Research (2025).
